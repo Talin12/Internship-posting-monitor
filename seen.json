@@ -94,8 +94,9 @@
 "lever:palantir:eb496d6a-a960-43d3-a09b-e3843052f54e",
 "lever:palantir:45e4617d-d658-4b30-8dc9-378ca84a027a",
 "greenhouse:coinbase:8376084",
-"ashby:ramp:b87e898f-8d8b-447d-b3d5-9073ccf7d109"
+"ashby:ramp:b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+"greenhouse:stripe:8496305"
 ],
-"last_run": "2026-12-17T15:41:59.701932+00:00",
+"last_run": "2026-12-17T18:13:03.909169+00:00",
 "last_error": ""
 }
